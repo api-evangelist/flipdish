@@ -72,7 +72,7 @@ Flipdish is an online ordering and branded-app platform that gives restaurants a
 
 Everything profiled for Flipdish is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/flipdish/](https://apis.io/providers/flipdish/)** — or go straight to one of the APIs or properties below.
 
-### APIs (85)
+### APIs (86)
 
 - [Flipdish Accounts API](https://apis.io/apis/flipdish/flipdish-accounts-api/) — Operations for Accounts.
 - [Flipdish Address API](https://apis.io/apis/flipdish/flipdish-address-api/) — Operations for Address.
@@ -95,7 +95,6 @@ Everything profiled for Flipdish is published on APIs.io rather than in this rep
 - [Flipdish Drivers API](https://apis.io/apis/flipdish/flipdish-drivers-api/) — Operations for Drivers.
 - [Flipdish Events API](https://apis.io/apis/flipdish/flipdish-events-api/) — Operations for Events.
 - [Flipdish Features API](https://apis.io/apis/flipdish/flipdish-features-api/) — Operations for Features.
-- [Flipdish Files API](https://apis.io/apis/flipdish/flipdish-files-api/) — Operations for Files.
 - [Flipdish FirebaseApps API](https://apis.io/apis/flipdish/flipdish-firebaseapps-api/) — Operations for Firebase Apps.
 - [Flipdish Fpm API](https://apis.io/apis/flipdish/flipdish-fpm-api/) — Operations for Fpm.
 - [Flipdish FulfillmentStateConfiguration API](https://apis.io/apis/flipdish/flipdish-fulfillmentstateconfiguration-api/) — Operations for Fulfillment State Configuration.
@@ -125,7 +124,6 @@ Everything profiled for Flipdish is published on APIs.io rather than in this rep
 - [Flipdish Payments API](https://apis.io/apis/flipdish/flipdish-payments-api/) — Operations for Payments.
 - [Flipdish PayoutReports API](https://apis.io/apis/flipdish/flipdish-payoutreports-api/) — Operations for Payout Reports.
 - [Flipdish Payouts API](https://apis.io/apis/flipdish/flipdish-payouts-api/) — Operations for Payouts.
-- [Flipdish PayoutsExport API](https://apis.io/apis/flipdish/flipdish-payoutsexport-api/) — Operations for Payouts Export.
 - [Flipdish ProcessingFeeConfigs API](https://apis.io/apis/flipdish/flipdish-processingfeeconfigs-api/) — Operations for Processing Fee Configs.
 - [Flipdish Receipts API](https://apis.io/apis/flipdish/flipdish-receipts-api/) — Operations for Receipts.
 - [Flipdish RestaurantVouchersPayGreen API](https://apis.io/apis/flipdish/flipdish-restaurantvoucherspaygreen-api/) — Operations for Restaurant Vouchers Pay Green.
@@ -146,19 +144,22 @@ Everything profiled for Flipdish is published on APIs.io rather than in this rep
 - [Flipdish Website API](https://apis.io/apis/flipdish/flipdish-website-api/) — Operations for Website.
 - [Flipdish WhiteLabelBuilds API](https://apis.io/apis/flipdish/flipdish-whitelabelbuilds-api/) — Operations for White Label Builds.
 - [Flipdish WhiteLabelConfig API](https://apis.io/apis/flipdish/flipdish-whitelabelconfig-api/) — Operations for White Label Config.
-- [Flipdish App Store API](https://apis.io/apis/flipdish/flipdish-app-store-api/) — Operations for App Store.
-- [Flipdish Audit Logs API](https://apis.io/apis/flipdish/flipdish-audit-logs-api/) — Operations for Audit Logs.
-- [Flipdish Authorization Tokens API](https://apis.io/apis/flipdish/flipdish-authorization-tokens-api/) — Operations for Authorization Tokens.
-- [Flipdish Bank Account API](https://apis.io/apis/flipdish/flipdish-bank-account-api/) — Operations for Bank Account.
-- [Flipdish Catalog Groups API](https://apis.io/apis/flipdish/flipdish-catalog-groups-api/) — Operations for Catalog Groups.
-- [Flipdish Catalog Items API](https://apis.io/apis/flipdish/flipdish-catalog-items-api/) — Operations for Catalog Items.
-- [Flipdish Catalog Products API](https://apis.io/apis/flipdish/flipdish-catalog-products-api/) — Operations for Catalog Products.
-- [Flipdish Location Areas API](https://apis.io/apis/flipdish/flipdish-location-areas-api/) — Operations for Location Areas.
-- [Flipdish Mobile Apps API](https://apis.io/apis/flipdish/flipdish-mobile-apps-api/) — Operations for Mobile Apps.
-- [Flipdish OAuth Clients API](https://apis.io/apis/flipdish/flipdish-oauth-clients-api/) — Operations for OAuth Clients.
-- [Flipdish Order Batches API](https://apis.io/apis/flipdish/flipdish-order-batches-api/) — Operations for Order Batches.
-- [Flipdish Payment Intents API](https://apis.io/apis/flipdish/flipdish-payment-intents-api/) — Operations for Payment Intents.
-- [Flipdish Push Notifications API](https://apis.io/apis/flipdish/flipdish-push-notifications-api/) — Operations for Push Notifications.
+- [Flipdish End User Fees API](https://apis.io/apis/flipdish/flipdish-enduserfees-api/) — The EndUserFees API from Flipdish — 2 operation(s) for enduserfees.
+- [Flipdish Integration Metadata Catalogue API](https://apis.io/apis/flipdish/flipdish-integrationmetadatacatalogue-api/) — The IntegrationMetadataCatalogue API from Flipdish — 1 operation(s) for integrationmetadatacatalogue.
+- [Flipdish White Label Contact Form Type API](https://apis.io/apis/flipdish/flipdish-whitelabelcontactformtype-api/) — The WhiteLabelContactFormType API from Flipdish — 1 operation(s) for whitelabelcontactformtype.
+- [Flipdish App Store API](https://apis.io/apis/flipdish/flipdish-app-store-api/) — The App Store API from Flipdish, for app store.
+- [Flipdish Audit Logs API](https://apis.io/apis/flipdish/flipdish-audit-logs-api/) — The Audit Logs API from Flipdish, for audit logs.
+- [Flipdish Authorization Tokens API](https://apis.io/apis/flipdish/flipdish-authorization-tokens-api/) — The Authorization Tokens API from Flipdish, for authorization tokens.
+- [Flipdish Bank Account API](https://apis.io/apis/flipdish/flipdish-bank-account-api/) — The Bank Account API from Flipdish, for bank account.
+- [Flipdish Catalog Groups API](https://apis.io/apis/flipdish/flipdish-catalog-groups-api/) — The Catalog Groups API from Flipdish, for catalog groups.
+- [Flipdish Catalog Items API](https://apis.io/apis/flipdish/flipdish-catalog-items-api/) — The Catalog Items API from Flipdish, for catalog items.
+- [Flipdish Catalog Products API](https://apis.io/apis/flipdish/flipdish-catalog-products-api/) — The Catalog Products API from Flipdish, for catalog products.
+- [Flipdish Location Areas API](https://apis.io/apis/flipdish/flipdish-location-areas-api/) — The Location Areas API from Flipdish, for location areas.
+- [Flipdish Mobile Apps API](https://apis.io/apis/flipdish/flipdish-mobile-apps-api/) — The Mobile Apps API from Flipdish, for mobile apps.
+- [Flipdish OAuth Clients API](https://apis.io/apis/flipdish/flipdish-oauth-clients-api/) — The OAuth Clients API from Flipdish, for oauth clients.
+- [Flipdish Order Batches API](https://apis.io/apis/flipdish/flipdish-order-batches-api/) — The Order Batches API from Flipdish, for order batches.
+- [Flipdish Payment Intents API](https://apis.io/apis/flipdish/flipdish-payment-intents-api/) — The Payment Intents API from Flipdish, for payment intents.
+- [Flipdish Push Notifications API](https://apis.io/apis/flipdish/flipdish-push-notifications-api/) — The Push Notifications API from Flipdish, for push notifications.
 
 ### Published properties
 
@@ -176,7 +177,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Flipdish Agentic Access](https://apis.io/agentic-access/flipdish/flipdish-agentic-access/)
 
-#### JSON Schema (278)
+#### JSON Schema (397)
 
 The data models the API reads and writes.
 
@@ -205,7 +206,7 @@ The data models the API reads and writes.
 - [PlayStoreConfigModel](https://apis.io/schemas/flipdish/apps-play-store-config-model/)
 - [Stream](https://apis.io/schemas/flipdish/apps-stream/)
 - [SupportedCountry](https://apis.io/schemas/flipdish/apps-supported-country/)
-- …and 253 more published on APIs.io
+- …and 372 more published on APIs.io
 
 #### JSON Structure (278)
 
@@ -238,12 +239,13 @@ Data models expressed in JSON Structure.
 - [Apps Supported Country Structure](https://apis.io/json-structure/flipdish/apps-supported-country-structure/)
 - …and 253 more published on APIs.io
 
-#### JSON-LD (10)
+#### JSON-LD (11)
 
 Linked-data contexts for the provider's vocabulary.
 
 - [Flipdish Apps Context](https://apis.io/jsonld/flipdish/flipdish-apps-context/)
 - [Flipdish Catalog Context](https://apis.io/jsonld/flipdish/flipdish-catalog-context/)
+- [Flipdish Context](https://apis.io/jsonld/flipdish/flipdish-context/)
 - [Flipdish Customers Context](https://apis.io/jsonld/flipdish/flipdish-customers-context/)
 - [Flipdish Devices Context](https://apis.io/jsonld/flipdish/flipdish-devices-context/)
 - [Flipdish Marketing Context](https://apis.io/jsonld/flipdish/flipdish-marketing-context/)
@@ -321,6 +323,37 @@ Postman and Open Collection request collections.
 - [Flipdish API - Customers](https://apis.io/collections/flipdish/open-flipdish-customers/)
 - …and 155 more published on APIs.io
 
+#### Overlays (88)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Flipdish Accounts Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-accounts-api-phrasing-overlay/)
+- [Flipdish Address Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-address-api-phrasing-overlay/)
+- [Flipdish Apm Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-apm-api-phrasing-overlay/)
+- [Flipdish App Store Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-app-store-api-phrasing-overlay/)
+- [Flipdish Apps Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-apps-api-phrasing-overlay/)
+- [Flipdish Appstoreconfigurations Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-appstoreconfigurations-api-phrasing-overlay/)
+- [Flipdish Appstoredeveloper Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-appstoredeveloper-api-phrasing-overlay/)
+- [Flipdish Appstoreentitlements Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-appstoreentitlements-api-phrasing-overlay/)
+- [Flipdish Audit Logs Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-audit-logs-api-phrasing-overlay/)
+- [Flipdish Authorization Tokens Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-authorization-tokens-api-phrasing-overlay/)
+- [Flipdish Bank Account Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-bank-account-api-phrasing-overlay/)
+- [Flipdish Campaigns Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-campaigns-api-phrasing-overlay/)
+- [Flipdish Cardreaders Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-cardreaders-api-phrasing-overlay/)
+- [Flipdish Catalog Groups Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-catalog-groups-api-phrasing-overlay/)
+- [Flipdish Catalog Items Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-catalog-items-api-phrasing-overlay/)
+- [Flipdish Catalog Products Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-catalog-products-api-phrasing-overlay/)
+- [Flipdish Catalogchanges Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-catalogchanges-api-phrasing-overlay/)
+- [Flipdish Catalogimages Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-catalogimages-api-phrasing-overlay/)
+- [Flipdish Channels Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-channels-api-phrasing-overlay/)
+- [Flipdish Clients Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-clients-api-phrasing-overlay/)
+- [Flipdish Contentsecuritypolicy Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-contentsecuritypolicy-api-phrasing-overlay/)
+- [Flipdish Crosssell Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-crosssell-api-phrasing-overlay/)
+- [Flipdish Customers Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-customers-api-phrasing-overlay/)
+- [Flipdish Deliveryzone Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-deliveryzone-api-phrasing-overlay/)
+- [Flipdish Device Api Phrasing Overlay](https://apis.io/overlays/flipdish/flipdish-device-api-phrasing-overlay/)
+- …and 63 more published on APIs.io
+
 #### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
@@ -329,12 +362,13 @@ Spectral rulesets for the provider's contracts.
 - [Flipdish API Rules](https://apis.io/rules/flipdish/flipdish-spectral-rules/)
 - [Flipdish — spectral rules rules](https://apis.io/rules/flipdish/flipdish-spectral-rules-spectral-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Flipdish Authentication](https://apis.io/security/flipdish/flipdish-authentication/)
 - [Flipdish Domain Security](https://apis.io/security/flipdish/flipdish-domain-security/)
+- [Flipdish Vulnerability Disclosure](https://apis.io/security/flipdish/flipdish-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
@@ -372,22 +406,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://www.flipdish.com/pricing)
 - [Support](https://help.flipdish.com)
 - [Blog](https://www.flipdish.com/resources/blog)
+- [Security](https://flipdish.com/security)
+- [Privacy policy](https://www.flipdish.com/privacy-policy)
 - [GitHub](https://github.com/flipdish)
+- [Status](https://status.flipdish.com/)
 
 ## API Evangelist rating
 
-**Kin Score 46.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 46.9** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 80.0 |
-| Contract quality | 61.6 |
+| Discoverability | 75.0 |
+| Contract quality | 59.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
-| Developer ergonomics | 45.2 |
-| Access clarity | 38.2 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 50.0 |
+| Access clarity | 42.6 |
 
-**Agent readiness 45.1** — agent-ready (gated down from agent-native)
+**Agent readiness 47.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -395,25 +432,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | documented (partial credit) |
 | MCP Server | verified |
-| Auth Clarity | negotiable (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | verified |
-| OpenAPI Examples | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
+| Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.1** — Payments
+**Regulatory alignment 18.8** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/flipdish/](https://apis.io/providers/flipdish/).
 
