@@ -72,7 +72,7 @@ Flipdish is an online ordering and branded-app platform that gives restaurants a
 
 Everything profiled for Flipdish is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/flipdish/](https://apis.io/providers/flipdish/)** — or go straight to one of the APIs or properties below.
 
-### APIs (86)
+### APIs (87)
 
 - [Flipdish Accounts API](https://apis.io/apis/flipdish/flipdish-accounts-api/) — Operations for Accounts.
 - [Flipdish Address API](https://apis.io/apis/flipdish/flipdish-address-api/) — Operations for Address.
@@ -147,19 +147,20 @@ Everything profiled for Flipdish is published on APIs.io rather than in this rep
 - [Flipdish End User Fees API](https://apis.io/apis/flipdish/flipdish-enduserfees-api/) — The EndUserFees API from Flipdish — 2 operation(s) for enduserfees.
 - [Flipdish Integration Metadata Catalogue API](https://apis.io/apis/flipdish/flipdish-integrationmetadatacatalogue-api/) — The IntegrationMetadataCatalogue API from Flipdish — 1 operation(s) for integrationmetadatacatalogue.
 - [Flipdish White Label Contact Form Type API](https://apis.io/apis/flipdish/flipdish-whitelabelcontactformtype-api/) — The WhiteLabelContactFormType API from Flipdish — 1 operation(s) for whitelabelcontactformtype.
-- [Flipdish App Store API](https://apis.io/apis/flipdish/flipdish-app-store-api/) — The App Store API from Flipdish, for app store.
-- [Flipdish Audit Logs API](https://apis.io/apis/flipdish/flipdish-audit-logs-api/) — The Audit Logs API from Flipdish, for audit logs.
-- [Flipdish Authorization Tokens API](https://apis.io/apis/flipdish/flipdish-authorization-tokens-api/) — The Authorization Tokens API from Flipdish, for authorization tokens.
-- [Flipdish Bank Account API](https://apis.io/apis/flipdish/flipdish-bank-account-api/) — The Bank Account API from Flipdish, for bank account.
-- [Flipdish Catalog Groups API](https://apis.io/apis/flipdish/flipdish-catalog-groups-api/) — The Catalog Groups API from Flipdish, for catalog groups.
-- [Flipdish Catalog Items API](https://apis.io/apis/flipdish/flipdish-catalog-items-api/) — The Catalog Items API from Flipdish, for catalog items.
-- [Flipdish Catalog Products API](https://apis.io/apis/flipdish/flipdish-catalog-products-api/) — The Catalog Products API from Flipdish, for catalog products.
-- [Flipdish Location Areas API](https://apis.io/apis/flipdish/flipdish-location-areas-api/) — The Location Areas API from Flipdish, for location areas.
-- [Flipdish Mobile Apps API](https://apis.io/apis/flipdish/flipdish-mobile-apps-api/) — The Mobile Apps API from Flipdish, for mobile apps.
-- [Flipdish OAuth Clients API](https://apis.io/apis/flipdish/flipdish-oauth-clients-api/) — The OAuth Clients API from Flipdish, for oauth clients.
-- [Flipdish Order Batches API](https://apis.io/apis/flipdish/flipdish-order-batches-api/) — The Order Batches API from Flipdish, for order batches.
-- [Flipdish Payment Intents API](https://apis.io/apis/flipdish/flipdish-payment-intents-api/) — The Payment Intents API from Flipdish, for payment intents.
-- [Flipdish Push Notifications API](https://apis.io/apis/flipdish/flipdish-push-notifications-api/) — The Push Notifications API from Flipdish, for push notifications.
+- [Flipdish Web Order Page API](https://apis.io/apis/flipdish/flipdish-weborderpage-api/) — The WebOrderPage API from Flipdish — 1 operation(s) for weborderpage.
+- [Flipdish App Store API](https://apis.io/apis/flipdish/flipdish-app-store-api/) — The App Store API from Flipdish — 2 operation(s) for app store.
+- [Flipdish Audit Logs API](https://apis.io/apis/flipdish/flipdish-audit-logs-api/) — The Audit Logs API from Flipdish — 2 operation(s) for audit logs.
+- [Flipdish Authorization Tokens API](https://apis.io/apis/flipdish/flipdish-authorization-tokens-api/) — The Authorization Tokens API from Flipdish — 2 operation(s) for authorization tokens.
+- [Flipdish Bank Account API](https://apis.io/apis/flipdish/flipdish-bank-account-api/) — The Bank Account API from Flipdish — 6 operation(s) for bank account.
+- [Flipdish Catalog Groups API](https://apis.io/apis/flipdish/flipdish-catalog-groups-api/) — The Catalog Groups API from Flipdish — 4 operation(s) for catalog groups.
+- [Flipdish Catalog Items API](https://apis.io/apis/flipdish/flipdish-catalog-items-api/) — The Catalog Items API from Flipdish — 4 operation(s) for catalog items.
+- [Flipdish Catalog Products API](https://apis.io/apis/flipdish/flipdish-catalog-products-api/) — The Catalog Products API from Flipdish — 4 operation(s) for catalog products.
+- [Flipdish Location Areas API](https://apis.io/apis/flipdish/flipdish-location-areas-api/) — The Location Areas API from Flipdish — 3 operation(s) for location areas.
+- [Flipdish Mobile Apps API](https://apis.io/apis/flipdish/flipdish-mobile-apps-api/) — The Mobile Apps API from Flipdish — 10 operation(s) for mobile apps.
+- [Flipdish OAuth Clients API](https://apis.io/apis/flipdish/flipdish-oauth-clients-api/) — The OAuth Clients API from Flipdish — 7 operation(s) for oauth clients.
+- [Flipdish Order Batches API](https://apis.io/apis/flipdish/flipdish-order-batches-api/) — The Order Batches API from Flipdish — 2 operation(s) for order batches.
+- [Flipdish Payment Intents API](https://apis.io/apis/flipdish/flipdish-payment-intents-api/) — The Payment Intents API from Flipdish — 1 operation(s) for payment intents.
+- [Flipdish Push Notifications API](https://apis.io/apis/flipdish/flipdish-push-notifications-api/) — The Push Notifications API from Flipdish — 2 operation(s) for push notifications.
 
 ### Published properties
 
@@ -177,7 +178,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Flipdish Agentic Access](https://apis.io/agentic-access/flipdish/flipdish-agentic-access/)
 
-#### JSON Schema (397)
+#### JSON Schema (513)
 
 The data models the API reads and writes.
 
@@ -206,7 +207,7 @@ The data models the API reads and writes.
 - [PlayStoreConfigModel](https://apis.io/schemas/flipdish/apps-play-store-config-model/)
 - [Stream](https://apis.io/schemas/flipdish/apps-stream/)
 - [SupportedCountry](https://apis.io/schemas/flipdish/apps-supported-country/)
-- …and 372 more published on APIs.io
+- …and 488 more published on APIs.io
 
 #### JSON Structure (278)
 
